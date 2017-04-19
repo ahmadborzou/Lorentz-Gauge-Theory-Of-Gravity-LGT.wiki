@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] (https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki)
+* [Home](https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki)
 
 **Test**
 
