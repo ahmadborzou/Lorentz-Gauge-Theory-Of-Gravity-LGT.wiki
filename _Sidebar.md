@@ -1,4 +1,4 @@
-**Lorentz Gauge Theory of Gravity**
+**Lorentz Gauge Theory**
 
 * [Home](https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki)
 
