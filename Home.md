@@ -20,9 +20,7 @@ Classic Gravity:
 
 Quantum Gravity:
 <ul>
-	<li>An essay on LGT for Gravity Research Foundation</li>
-	<li>Quantum Lorentz gauge thoery in TeV scale</li>
-	<li>Exact vacuum static solutions of LGT</li>
+	<li>LGT in Linear Colliders</li>
 
 </ul>
 
