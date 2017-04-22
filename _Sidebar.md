@@ -3,6 +3,6 @@
 * [Introduction to LGT](https://youtu.be/yCjo_fO_-NY)
 
 * Classic
-*    * Classically effective LGT(Comin soon) 
+*    * Classically effective LGT 
 
 
