@@ -10,10 +10,8 @@
 
 Classic Gravity:
 <ul>
-	<li>An essay on LGT for Gravity Research Foundation</li>
-	<li>Quantum Lorentz gauge thoery in TeV scale</li>
-	<li>Exact vacuum static solutions of LGT</li>
-
+    <li> Classically effective LGT(coming soon)</li>
+    <li> Zero order cosmology(coming soon)</li>
 </ul>
 
 <hr width=50%>
