@@ -10,8 +10,8 @@
 
 Classic Gravity:
 <ul>
-    <li> Classically effective LGT(coming soon)</li>
-    <li> Zero order cosmology(coming soon)</li>
+    <li> Classically Effective LGT(coming soon)</li>
+    <li> Zero Order Cosmology(coming soon)</li>
 </ul>
 
 <hr width=50%>
