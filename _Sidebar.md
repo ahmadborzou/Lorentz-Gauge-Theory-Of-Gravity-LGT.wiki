@@ -1,5 +1,5 @@
 **Lorentz Gauge Theory**
 
-* [Introduction to LGT](https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki)
+* [Introduction to LGT](https://youtu.be/yCjo_fO_-NY)
 
 
