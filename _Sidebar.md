@@ -1,9 +1,16 @@
 **Lorentz Gauge Theory of Gravity (LGT)**
+<ul>
+<li> <a href="https://youtu.be/yCjo_fO_-NY">LGT Overview</a></li>
 
-* [Introduction to LGT](https://youtu.be/yCjo_fO_-NY)
+<li> Classic Gravity</li>
+    <ul>
+    <li> Classically effective LGT(coming soon)</li>
+    <li> Zero order cosmology(coming soon)</li>
+    </ul>
 
-* Classic
-*    * Classically effective LGT(coming soon)
-*    * Zero order cosmology(coming soon)
 
-
+<li> Quantum Gravity </li>
+<ul>
+<li> LGT in Linear Colliders </li>
+</ul>
+</ul>
