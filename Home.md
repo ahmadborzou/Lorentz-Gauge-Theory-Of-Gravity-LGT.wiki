@@ -2,10 +2,8 @@
 <div align="center"> Lorentz Gauge Theory of Gravity</div>
 <div align="center"> (LGT)</div>
 <hr>
-<div align="center"> &#8665 &#8664</div>
 
-
-<div align="left"> Classic Gravity
+Classic Gravity:
 <ul>
 	<li>An essay on LGT for Gravity Research Foundation</li>
 	<li>Quantum Lorentz gauge thoery in TeV scale</li>
@@ -13,12 +11,9 @@
 
 </ul>
 
+<hr width=50%>
 
-</div>
-  
-
-
-<div align="right"> Quantum Gravity
+Quantum Gravity:
 <ul>
 	<li>An essay on LGT for Gravity Research Foundation</li>
 	<li>Quantum Lorentz gauge thoery in TeV scale</li>
@@ -26,8 +21,7 @@
 
 </ul>
 
-
-</div>     
+    
 
 
 
