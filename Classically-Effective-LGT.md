@@ -1,1 +1,1 @@
-Coming soon
+<p> LGT is a theory for extremely small scales that are not of interest in classical problems. It is therefore appropriate to integrate these small scales out of LGT. This page is devoted to this prcess. </p>
