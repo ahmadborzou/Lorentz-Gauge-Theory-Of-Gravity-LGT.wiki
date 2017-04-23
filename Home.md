@@ -8,7 +8,8 @@
 </div>
 <hr>
 
-Classic Gravity:
+<ul>
+<li>Classic Gravity:</li>
 <ul>
     <li> Classically Effective LGT(coming soon)</li>
     <li> Zero Order Cosmology(coming soon)</li>
@@ -16,12 +17,12 @@ Classic Gravity:
 
 <hr width=50%>
 
-Quantum Gravity:
+<li>Quantum Gravity:</li>
 <ul>
 	<li>LGT in Linear Colliders</li>
 
 </ul>
-
+</ul>
     
 
 
