@@ -14,6 +14,7 @@ alt="Looks Like Image is Lost" width="370" height="216" border="30" /></a>
 <hr>
 
 <ul>
+<div align="center">The followings are technical explanation of each published paper</div>
 <li>Basics</li>
 
 <li>Classical Gravity</li>
