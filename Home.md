@@ -7,7 +7,7 @@
 
 <div align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=yCjo_fO_-NY&t=58s
-" target="_blank"><img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/images/deSitterSpace.png" 
+" target="_blank"><img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/images/LGTOverviewPic.jpg" 
 alt="Looks Like Image is Lost" width="240" height="180" border="10" /></a>
 
 [![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/yCjo_fO_-NY/1.jpg?time=1492899536576)](http://www.youtube.com/watch?v=yCjo_fO_-NY&t=58s)
