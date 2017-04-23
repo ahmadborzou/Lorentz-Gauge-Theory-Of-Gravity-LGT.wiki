@@ -8,7 +8,7 @@
 <div align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=yCjo_fO_-NY&t=58s
 " target="_blank"><img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/images/LGTOverviewPic.jpg" 
-alt="Looks Like Image is Lost" width="240" height="180" border="10" /></a>
+alt="Looks Like Image is Lost" width="288" height="216" border="30" /></a>
 </div>
 
 <hr>
