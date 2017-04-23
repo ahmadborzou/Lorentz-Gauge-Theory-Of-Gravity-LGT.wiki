@@ -9,7 +9,7 @@
 <hr>
 
 <ul>
-<li>Basics:</li>
+<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Basics">Basics:</a></li>
 
 <li>Classical Gravity:</li>
 <ul>
