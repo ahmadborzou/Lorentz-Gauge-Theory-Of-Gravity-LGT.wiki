@@ -17,7 +17,6 @@
     <li> Zero Order Cosmology</li>
 </ul>
 
-<hr width=50%>
 
 <li>Quantum Gravity:</li>
 <ul>
