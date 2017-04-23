@@ -9,10 +9,10 @@
 <hr>
 
 <ul>
-<li>Classic Gravity:</li>
+<li>Classical Gravity:</li>
 <ul>
-    <li> Classically Effective LGT(coming soon)</li>
-    <li> Zero Order Cosmology(coming soon)</li>
+    <li> Classically Effective LGT</li>
+    <li> Zero Order Cosmology</li>
 </ul>
 
 <hr width=50%>
@@ -22,12 +22,4 @@
 	<li>LGT in Linear Colliders</li>
 
 </ul>
-</ul>
-    
-
-
-
-
-
-
-                
+</ul>               
