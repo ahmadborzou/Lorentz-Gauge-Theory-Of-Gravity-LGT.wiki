@@ -3,9 +3,12 @@
 <div align="center"> (LGT)</div>
 
 <div align="center"> 
-<a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a>
+<a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a></div>
+
+<div align="center">
 [![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/yCjo_fO_-NY/1.jpg?time=1492899536576)](http://www.youtube.com/watch?v=yCjo_fO_-NY&t=58s)
 </div>
+
 <hr>
 
 <ul>
