@@ -9,18 +9,18 @@
 <hr>
 
 <ul>
-<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Basics">Basics</a></li>
+<li>Basics</li>
 
-<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity">Classical Gravity</li>
+<li>Classical Gravity</li>
 <ul>
-    <li> Classically Effective LGT</li>
-    <li> Zero Order Cosmology</li>
+    <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity">Classically Effective LGT</a></li>
+    <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity"> Zero Order Cosmology</a></li>
 </ul>
 
 
-<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Quantum-Gravity">Quantum Gravity</a></li>
+<li>Quantum Gravity</li>
 <ul>
-	<li>LGT in Linear Colliders</li>
+	<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity">LGT in Linear Colliders</a></li>
 
 </ul>
 </ul>               
