@@ -1,5 +1,5 @@
 ### <div align="center">Welcome to the Wiki for </div>
-<div align="center"> Lorentz Gauge Theory of Gravity</div>
+<div align="center"> <b>Lorentz Gauge Theory of Gravity</b></div>
 <div align="center"> (LGT)</div>
 <div align="center"> <a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a>
 
