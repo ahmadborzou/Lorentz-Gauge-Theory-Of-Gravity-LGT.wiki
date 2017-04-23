@@ -20,7 +20,7 @@
 
 <li>Quantum Gravity</li>
 <ul>
-	<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity">LGT in Linear Colliders</a></li>
+	<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/LGT-in-Linear-Colliders">LGT in Linear Colliders</a></li>
 
 </ul>
 </ul>               
