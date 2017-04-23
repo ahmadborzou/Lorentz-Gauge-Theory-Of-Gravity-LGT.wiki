@@ -1,9 +1,9 @@
 ### <div align="center">Welcome to the Wiki for </div>
 <div align="center"> <b>Lorentz Gauge Theory of Gravity</b></div>
 <div align="center"> (LGT)</div>
-<div align="center"> <a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a>
 
 [![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/yCjo_fO_-NY/1.jpg?time=1492899536576)](http://www.youtube.com/watch?v=yCjo_fO_-NY&t=58s)
+<div align="center"> <a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a>
 
 </div>
 <hr>
@@ -13,7 +13,7 @@
 
 <li>Classical Gravity</li>
 <ul>
-    <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity">Classically Effective LGT</a></li>
+    <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classically-Effective-LGT">Classically Effective LGT</a></li>
     <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classical-Gravity"> Zero Order Cosmology</a></li>
 </ul>
 
