@@ -1,7 +1,6 @@
 <ul>
 <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Home">Home</a></li>
 <li><a href="https://youtu.be/yCjo_fO_-NY"> Overview</a></li>
-<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Basics">Basics</a></li>
 
 <li>Classical Gravity</li>
 <ul>
