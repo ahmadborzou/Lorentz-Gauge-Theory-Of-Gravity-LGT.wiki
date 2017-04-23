@@ -9,7 +9,7 @@
 <hr>
 
 <ul>
-<li>Basics</li>
+<li>Basics:</li>
 
 <li>Classical Gravity:</li>
 <ul>
