@@ -20,9 +20,6 @@ alt="Looks Like Image is Lost" width="370" height="216" border="30" /></a>
 
 
 
-
-<li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Basics">Basics</a></li>
-
 <li>Classical Gravity</li>
 <ul>
     <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Classically-Effective-LGT">Classically Effective LGT</a></li>
