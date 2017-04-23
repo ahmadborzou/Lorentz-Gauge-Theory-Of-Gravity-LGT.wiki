@@ -11,7 +11,7 @@
 alt="Looks Like Image is Lost" width="370" height="216" border="30" /></a>
 </div>
 
-<div align="center"> <h4> Based on <a href="http://inspirehep.net/record/1332502">this paper</a> </h4></div>
+<div align="center"> <h4> <a href="http://inspirehep.net/record/1332502">Here is the principal paper</a> </h4></div>
 <div align="center">  A mathematica code to calculate all the important objects if a tetrad is provided. <a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/Codes/Mathematica/SphericalStatic_Exterior.nb">Click Here</a></div>
 
 <hr>
