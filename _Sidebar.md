@@ -1,5 +1,5 @@
 <ul>
-<li>Download the whole repository <a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/archive/master.zip">here </a> </li>
+<li> <a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/archive/master.zip">Download the repository </a> </li>
 <li><a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/wiki/Home">Home</a></li>
 
 
