@@ -10,3 +10,5 @@
 " target="_blank"><img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/images/EffectiveLGT.jpg" 
 alt="Looks Like Image is Lost" width="370" height="216" border="30" /></a>
 </div>
+<br>
+<div align="center">  A mathematica code to calculate all the important objects if a tetrad is provided. <a href="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/ClassicalyEffectiveLGT/Codes/Mathematica/SphericalStatic_Exterior.nb">Click Here</a></div>
