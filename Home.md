@@ -3,10 +3,10 @@
 <div align="center"> (LGT)</div>
 
 <div align="center"> 
-<a href="https://youtu.be/yCjo_fO_-NY"> Watch an overview</a></div>
+<a href="https://www.youtube.com/watch?v=jbF-a7IlIgQ"> Watch an overview</a></div>
 
 <div align="center">
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=yCjo_fO_-NY&t=58s
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=jbF-a7IlIgQ&t=58s
 " target="_blank"><img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/images/LGTOverviewPic.jpg" 
 alt="Looks Like Image is Lost" width="370" height="216" border="30" /></a>
 </div>
