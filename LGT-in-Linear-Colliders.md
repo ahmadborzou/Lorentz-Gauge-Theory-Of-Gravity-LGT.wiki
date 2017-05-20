@@ -1,8 +1,5 @@
 <p> We have studied LGT effects that are observable in an electron positron collider. </p>
 
-<img src="https://github.com/ahmadborzou/Lorentz-Gauge-Theory-Of-Gravity-LGT/blob/master/LGT_ElectronPositron_Colliders/Plots/XSBhabha.pdf" 
-alt="Looks Like Image is Lost" width="370" height="216" border="30" />
-
 <div align="center"> <h4> <a >Based on this paper</a> </h4></div>
 
 <div align="center"> <b>A Presentation is Coming</b></div>
